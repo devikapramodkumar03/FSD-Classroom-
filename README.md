@@ -1,2 +1,2 @@
-# FSD CLASSROOM PROJECT 
-# Devika Pramod Kumar
+# MERN Practise
+
